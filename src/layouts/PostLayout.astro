@@ -12,6 +12,11 @@ const { post, locale } = Astro.props;
 const t = UI[locale];
 
 const { title, chapter, pubDatetime, modDatetime, authors, description, cover } = post.data;
+// Les descriptions importées de Ghost sont le corps entier de l'article (≈ 500 caractères) :
+// Google les ignore. On garde une description ≤ 160 signes, sinon on prend le premier paragraphe du texte.
+const plain = (post.body || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[[^\]]*\]\([^)]*\)/g, '$1').replace(/[#>*_`]/g, '').replace(/\s+/g, ' ').trim();
+const firstParagraph = plain.split(/(?<=\.)\s|\n/).find((s) => s.trim().length >= 40) || plain;
+const metaDescription = description && description.length <= 160 ? description : firstParagraph.slice(0, 157).replace(/\s+\S*$/, '') + (firstParagraph.length > 157 ? '…' : '');
 const dateStr = pubDatetime.toLocaleDateString(locale === 'fr' ? 'fr-FR' : 'ru-RU', {
   year: 'numeric', month: 'long', day: 'numeric',
 });
@@ -58,7 +63,7 @@ const articleJsonLd = {
 <BaseLayout
   locale={locale}
   title={title}
-  description={description}
+  description={metaDescription}
   path={path}
   ogType="article"
   ogImage={cover || COVER_IMAGE}

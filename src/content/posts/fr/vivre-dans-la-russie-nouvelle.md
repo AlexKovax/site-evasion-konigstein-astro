@@ -11,7 +11,7 @@ lang: "fr"
 
 Gueorgui ne raconte pas grand-chose sur la vie matérielle de la famille à Moscou à cette époque, sinon qu’ils logent tous dans un baraquement, où Vladimir n’a même pas un lit à lui. Il a repris ses études et obtient un diplôme de l’Institut énergétique de Moscou. Il devient ingénieur électricien au Bolchoï. En 1929, il se marie avec une cousine germaine, originaire elle aussi de Tachkent. Il a 37 ans.
 
-![](/content/images/2020/03/image-9.png)
+![19. Vivre dans la Russie nouvelle (image 1)](/content/images/2020/03/image-9.png)
 
 En 1933, naît leur fils Gueorgui. Il a enfin son logement, deux pièces dans un appartement communautaire, dont une pièce sans fenêtre.
 

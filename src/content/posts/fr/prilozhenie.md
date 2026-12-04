@@ -14,7 +14,7 @@ Georges Pavlovitch Bennigsen fut le premier (bien que non abouti) compagnon d'é
 
 Quoi qu'il en soit, ayant découvert au fil de notre récit de quel comte Bennigsen il s'agissait, sa personnalité a soudainement pris pour moi un intérêt particulier ; j'ai voulu en savoir plus sur cet officier russe tourmenté par on ne sait quelles souffrances. Il y avait en lui une énigme dramatique qui m'attirait, comme s'il — tel un saint en Christ (tel était son aspect, avec ses cheveux et sa barbe laissés longs, vêtu d'une vieille veste en cuir déchirée au lieu de l'uniforme militaire obligatoire !) — avait vu dans les événements advenus ce que les autres ne voyaient pas encore.
 
-![](/content/images/2020/prilozhenie/image1.png)
+![Annexe (image 1)](/content/images/2020/prilozhenie/image1.png)
 
 Parmi les informations dont je dispose sur les détenus de ce camp, je ne perçois aucun traumatisme psychologique, ni chez le souriant chef d'état-major du 13e corps — malgré la capitulation et la captivité — ni, encore moins, chez le général Kliouev, commandant du corps, qui collabora avec l'administration du camp afin d'améliorer ses propres conditions de détention.
 
@@ -30,11 +30,11 @@ Pour ceux qui ont survécu, sans doute, leur enfance et leur jeunesse ont dû se
 
 Voici leur maison de maître à Gourevo, dans le district de Veniov du gouvernement de Toula, devenue le nid familial après son acquisition en 1876 par Paul Alexandrovitch. Une maison de l'époque alexandrine, avec un jardin à la française et un parc à l'anglaise.
 
-![](/content/images/2020/prilozhenie/image2.jpeg)
+![Annexe (image 2)](/content/images/2020/prilozhenie/image2.jpeg)
 
 La propriété n'avait pas été acquise dans ce bel endroit par hasard. Elle se trouvait à seulement trois kilomètres de Khrouslovka, où possétaient une magnifique propriété les parents de l'épouse de Paul Alexandrovitch : le « roi du chemin de fer de Russie » baron Karl von Meck et son épouse Nadejda Filaretovna, bienfaitrice de Tchaïkovski.
 
-![](/content/images/2020/prilozhenie/image3.jpeg)
+![Annexe (image 3)](/content/images/2020/prilozhenie/image3.jpeg)
 
 En 1923, cette propriété abrita l'orphelinat de Khrouslovka.
 
@@ -42,11 +42,11 @@ En 1977, l'orphelinat fut fermé et le bâtiment remis à l'usine locale pour se
 
 Voici à quoi ressemblait la maison au milieu des années 1980.
 
-![](/content/images/2020/prilozhenie/image4.jpeg)
+![Annexe (image 4)](/content/images/2020/prilozhenie/image4.jpeg)
 
 Puis la maison fut abandonnée, et dans les années 1990, l'usine ainsi que tous ses biens furent privatisés. Le nouveau propriétaire privé ne fait rien pour sa préservation. La maison se dresse, abandonnée.
 
-![](/content/images/2020/prilozhenie/image5.jpeg)
+![Annexe (image 5)](/content/images/2020/prilozhenie/image5.jpeg)
 
 Du passé soviétique de ce bâtiment en ruine, il ne reste qu'une inscription au-dessus de l'entrée :
 
@@ -64,7 +64,7 @@ L'aîné, Emmanuel, a choisi une carrière civile : il termina la plus prestigie
 
 Georges, Leonti et Adam suivirent la voie militaire et furent diplômés du Corps des Pages. Tous commencèrent leur service dans la Garde impériale : Georges au régiment Preobrajenski, Leonti et Adam dans les régiments de la Garde à cheval.
 
-![](/content/images/2020/prilozhenie/image6.png)
+![Annexe (image 6)](/content/images/2020/prilozhenie/image6.png)
 
 Les sœurs grandirent sous l'aile parentale à Saint-Pétersbourg, où le père fit construire un luxueux immeuble de rapport à l'angle de la perspective Sredni et de la 12e ligne de l'île Vassilievski (aujourd'hui monument architectural). Eux-mêmes vivaient tout près.
 
@@ -74,7 +74,7 @@ Le premier coup de tonnerre des bouleversements à venir pour la famille Bennigs
 
 Commence la guerre russo-japonaise.
 
-![](/content/images/2020/prilozhenie/image7.jpeg)
+![Annexe (image 7)](/content/images/2020/prilozhenie/image7.jpeg)
 
 Leonti, capitaine d'état-major du régiment des hussards de la Garde, âgé de 24 ans, se porta volontaire pour être transféré dans la flotte avec rétrogradation, et devint officier de quart-artilleur sur le cuirassé « Borodino ». Il partit en mission avec le 2e escadron pour porter secours à Port-Arthur assiégé, et périt à Tsoushima le 15 mai 1905. Le seul survivant de l'équipage du cuirassé, composé de 900 hommes, le matelot Semion Iouchine, raconta plus tard que la veille, le sous-lieutenant Bennigsen avait été gravement blessé mais continuait de participer au combat. Il périt sous ses yeux, touché à la poitrine par un éclat d'obus. Ses derniers mots : « Ça brûle, ça brûle !.. »
 
@@ -94,15 +94,15 @@ La guerre mondiale a épargné les frères Bennigsen, et donc toute la famille. 
 
 Les frères combattent : Georges au nord, Adam au sud, et Emmanuel au nord-est, dans l'armée de Ioudenitch. Et dans cette guerre « Madame la chance » leur a préservé la vie, mais sans leur offrir d'autre issue que de quitter la Russie pour toujours : Georges partira avec le corps expéditionnaire britannique et s'installera à Londres, Adam, depuis la Crimée par Constantinople, atteindra Paris, où se retrouvera le troisième frère — Emmanuel. Heureusement, ils ont pu emmener leurs familles.
 
-![](/content/images/2020/prilozhenie/image8.jpeg)
+![Annexe (image 8)](/content/images/2020/prilozhenie/image8.jpeg)
 
 Mais les sœurs...
 
-![](/content/images/2020/prilozhenie/image9.jpeg)
+![Annexe (image 9)](/content/images/2020/prilozhenie/image9.jpeg)
 
-![](/content/images/2020/prilozhenie/image10.png)
+![Annexe (image 10)](/content/images/2020/prilozhenie/image10.png)
 
-![](/content/images/2020/prilozhenie/image11.jpeg)
+![Annexe (image 11)](/content/images/2020/prilozhenie/image11.jpeg)
 
 Les sœurs sont devenues, au sens propre du terme, des otages de la guerre civile — de la division du peuple en deux confessions : l'une sous les bannières blanches, l'autre sous les rouges (sans compter les autres « divisionnistes » moins importants, sous bannières noires, vertes et gris-brun-mauve). Semble-t-il, depuis la littérature historique et la simple littérature, depuis les traditions familiales, nous connaissons déjà d'innombrables exemples de destins humains devenus monnaie d'échange au prix payé par les Blancs et les Rouges dans leur lutte pour le pouvoir, et, plus encore, par les millions d'êtres humains ordinaires entraînés pendant des années et des décennies dans cette lutte. Et pourtant, chaque fois qu'un lien personnel se crée avec quelqu'un de ces disparus depuis longtemps dans cette histoire (Georges Bennigsen — le compagnon de captivité de notre grand-père) — on est frappé par l'ampleur épique que prend parfois la balance humaine du bien et du mal.
 
@@ -114,13 +114,13 @@ Dans une brochure de 1921, ce sens se formule encore plus brièvement : _le prem
 
 Le général Gabbine a eu la chance de tomber sur Dzerjinski lui-même, et non sur Latsis, qui, soit dit en passant, remplaça Dzerjinski à l'été 1918 au poste de président de la V-Tchéka.
 
-![](/content/images/2020/prilozhenie/image12.png)
+![Annexe (image 12)](/content/images/2020/prilozhenie/image12.png)
 
 Mais pour Latsis lui-même, « la chance » tourna : en 1938, ses camarades du NKVD le fusilleront, accusé d'avoir « appartenu au "centre" d'une organisation fasciste nationaliste lettone ». Certes, en 1956, il fut réhabilité, et en 1988 — en pleine Glasnost et Perestroïka — on émettra même un timbre-poste commémoratif en l'honneur de ce « dirigeant soviétique, homme d'État et de parti ».
 
 Ksenia Bennigsen sera arrêtée comme otage « jusqu'à la fin de la guerre civile » en mai 1919 (elle vient d'enterrer son père, mort en avril). Commencera son chemin de croix à travers les prisons et les camps — la prison de Boutyrski, le camp de l'ancien monastère Novospasski, l'hôpital de concentration de Brest, encore un camp — cette fois au monastère Ivanovski...
 
-![](/content/images/2020/prilozhenie/image13.jpeg)
+![Annexe (image 13)](/content/images/2020/prilozhenie/image13.jpeg)
 
 Les monastères devenaient des camps en premier lieu, car, selon leurs organisateurs, ils répondaient à l'exigence d'isoler les gens. Et c'était l'idée centrale des bolcheviks à cette époque : isoler les ennemis potentiels.
 

@@ -19,7 +19,7 @@ C'est en 1919 seulement qu'après une série de démarches, il arrive à Moscou,
 
 Le général Gabbine, en effet, a dû quitter précipitamment Tachkent en 1918 et il a fait venir sa famille à Moscou. Gueorgui me montre une photo datant du milieu des années 1920.
 
-![](/content/images/2020/03/-.-.------.-------1.jpg)
+![17. La famille Gabbine (presque) réunie (image 1)](/content/images/2020/03/-.-.------.-------1.jpg)
 
 On voit le général, sa femme, ses trois filles et deux fils : Vladimir et Piotr, le frère aîné. Il avait le grade de capitaine et a combattu avec les Blancs au sud de la Russie, a été fait prisonnier et a accepté de servir dans l’Armée rouge. Jusqu’au début des années 1930, il est ingénieur militaire, auteur entre autres d’un type de pont provisoire dit « pont Gabbine »
 

@@ -17,17 +17,17 @@ Ce passage de "Ceux de 14" de Maurice Genevoix est la première émotion forte q
 
 Et soudain je revois ces lieux si connus sous un autre jour. Gercourt, dont si souvent nous avons dévalé la pente qui mène à Dannevoux à vélo avec mon cousin Alain - je revois la fois où il a fait un vol plané et s'est relevé avec du sang sur les mains et le visage, à mon grand effroi -, Dannevoux où nous avons passé tant de vacances. Dannevoux ce village si ordinaire, avec ses rues où la seule attraction était le passage des vaches matin et soir. La Meuse, principal but de promenade, mais qui n'offrait pas un paysage extraordinairement pittoresque, le cimetière allemand, si peu cimetière à mes yeux d'enfant avec ses croix toutes pareilles et ses arbres magnifiques... Plutôt un parc. Je n'ai jamais remarqué, au cours de toutes ces promenades la "chaîne de collines bleues" dont parle Maurice Genevoix. Mais soudain grâce à ces lignes et la suite terrible de son récit, la guerre prend corps.
 
-![](/content/images/2020/03/Dannevoux.jpg)
+![1. Quand les souvenirs reviennent (image 1)](/content/images/2020/03/Dannevoux.jpg)
 
 Au fond, la côte de Gercourt, beaucoup moins raide et longue que dans mon souvenir.
 
-![](/content/images/2020/03/Dannevoux3.jpg)
+![1. Quand les souvenirs reviennent (image 2)](/content/images/2020/03/Dannevoux3.jpg)
 
 Dannevoux de nos jours: la "grand rue", avec à gauche l'école où le grand-père était instituteur.
 
 Ci-dessous: Dannevoux occupé par les Allemands.
 
-![](/content/images/2020/04/1-CPA-GUERRE-1914-1918-Dannevoux-2.jpg)
+![1. Quand les souvenirs reviennent (image 3)](/content/images/2020/04/1-CPA-GUERRE-1914-1918-Dannevoux-2.jpg)
 
 Je repense aux évasions du grand-père. Il a été mobilisé et fait prisonnier dès août 14. Il s’est échappé trois fois, a été rattrapé trois fois. Il nous les avait racontées, ses évasions, mon père les avait enregistrées sur un magnétophone de l’époque, mais la bande s’est perdue.
 

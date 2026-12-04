@@ -64,10 +64,10 @@ lang: "ru"
 
 </div>
 
-![](/content/images/2020/03/lettre-evasion-1.png)
+![3. Заявление на получение медали за побег (image 1)](/content/images/2020/03/lettre-evasion-1.png)
 
-![](/content/images/2020/03/lettre-evasion2-1.png)
+![3. Заявление на получение медали за побег (image 2)](/content/images/2020/03/lettre-evasion2-1.png)
 
-![](/content/images/2020/03/lettre-evasion3-1.png)
+![3. Заявление на получение медали за побег (image 3)](/content/images/2020/03/lettre-evasion3-1.png)
 
 Это был лагерь **Кёнигштайн**!

@@ -11,7 +11,7 @@ lang: "fr"
 
 L’histoire de la famille Gabbine commence en Asie Centrale. Le grand-père de Vladimir, Ivan, est arrivé dans cette région en tant que « missionnaire » dans la deuxième moitié du 19ème siècle. Après la prise de Tachkent, de Samarcande et l'établissement du protectorat sur les émirats de Boukhara et Kokand par l'armée russe commence l'histoire de la colonisation. Les Gabbine sont en quelque sorte des "pieds-noirs" russes.
 
-![](/content/images/2020/03/image-4.png)
+![15. Avant 1914. Une famille russe au Turkestan (image 1)](/content/images/2020/03/image-4.png)
 
 Nikolaï Karazin "Entrée des troupes russes à Samarcande le 8 juin 1868", 1888 (Musée russe de Saint-Pétersbourg)
 
@@ -19,35 +19,35 @@ L'auteur du tableau, officier de l'armée tsariste qui a participé à la conqu�
 
 C’est le début de la colonisation de l’Asie centrale par la Russie, qui lui donne le nom de Gouvernement général du Turkestan (à l’époque soviétique, cette région sera divisée en 5 républiques, qui sont aujourd’hui 5 États indépendants). C’est ici, à Samarcande, que naît Nikolaï Ivanovitch Gabbine, le père de Vladimir. Mais sa vie se déroulera surtout à Tachkent. Il deviendra général de l’armée du Tsar, mais travaille comme ingénieur: il supervise la construction d’infrastructures (création du réseau d’eau courante à Tachkent), usines, filatures de coton... C’est là que verront le jour ses 6 enfants, dont Vladimir.
 
-![](/content/images/2020/03/0-----------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 2)](/content/images/2020/03/0-----------------.jpg)
 
 Les portes de la ville de Tachkent
 
-![](/content/images/2020/03/38.------------------------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 3)](/content/images/2020/03/38.------------------------------.jpg)
 
 
 
 *La ville ouzbèque: une mosquée*
 
-![](/content/images/2020/03/49.-----------------------------------------------------------------1910--..jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 4)](/content/images/2020/03/49.-----------------------------------------------------------------1910--..jpg)
 
 
 
 *La première automobile à Tachkent*
 
-![](/content/images/2020/05/--------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 5)](/content/images/2020/05/--------.jpg)
 
 
 
 *Le premier cinéma (appelé alors électro-théâtre), le "Moulin Rouge"*
 
-![](/content/images/2020/03/--------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 6)](/content/images/2020/03/--------------.jpg)
 
 
 
 *Le premier tramway. C'est Nikolaï Gabbine qui a participé à la construction du dépôt.*
 
-![](/content/images/2020/03/11.---------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 7)](/content/images/2020/03/11.---------.jpg)
 
 Voici la description de Samarcande en 1901, par un voyageur russe, A. Markov:
 
@@ -55,7 +55,7 @@ Voici la description de Samarcande en 1901, par un voyageur russe, A. Markov:
 
 Partout règnent l'ordre et la propreté. On voit tout de suite qu'ici tout est créé par la force militaire; c'est elle qui pave les routes, qui construit, qui plante, qui irrigue.
 
-![](/content/images/2020/03/6.-----------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 8)](/content/images/2020/03/6.-----------------.jpg)
 
 Je suis depuis longtemps arrivé à la conviction que le Russe est un homme étonnant, s'il est dirigé par une discipline sévère. L'Anglais, c'est tout le contraire. Il étonne là où il peut manifester sa personnalité et sa liberté d'initiative. Les meilleurs exemples en sont nos moines et nos soldats: une exploitation paysanne russe naturellement négligée se transforme en une ferme hollandaise propre et pimpante quelque part au monastère des Solovki dans le cadre strict du règlement monastique. Et ce que peut accomplir notre soldat sur l'ordre du chef, cela est bien connu de tous ceux qui ont visité nos provinces orientales, civilisées par l'armée russe."
 
@@ -71,16 +71,16 @@ Dans la mémoire de Vladimir, cette enfance à Tachkent restera comme le souveni
 
 Les sœurs de Vladimir font leurs études au lycée de filles:
 
-![](/content/images/2020/03/8.-----------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 9)](/content/images/2020/03/8.-----------------.jpg)
 
 Vladimir, comme ses deux frères aînés, suit une formation militaire et devient officier. Cette formation commence dans l'Ecole des cadets à Tachkent.
 
-![](/content/images/2020/03/image-5.png)
+![15. Avant 1914. Une famille russe au Turkestan (image 10)](/content/images/2020/03/image-5.png)
 
-![](/content/images/2020/03/34.-----------------.jpg)
+![15. Avant 1914. Une famille russe au Turkestan (image 11)](/content/images/2020/03/34.-----------------.jpg)
 
 Il entre ensuite à l’Institut militaire de Tachkent et commence sa carrière d’officier au Turkestan\*.
 
-![](/content/images/2020/04/image-2.png)
+![15. Avant 1914. Une famille russe au Turkestan (image 12)](/content/images/2020/04/image-2.png)
 
 Vladimir élève officier avec ses soeurs Vladimir avec ses soeurs Nina et Nina et Eléna Valentina

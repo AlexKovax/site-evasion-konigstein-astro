@@ -19,7 +19,7 @@ La stratégie allemande a conçu une attaque massive contre la France en contour
 
 Nous avons découvert sur un site très documenté [le récit des combats du 25](http://www.chtimiste.com/batailles1418/divers/historique25BCP.htm)e [bataillon](http://www.chtimiste.com/batailles1418/divers/historique25BCP.htm). Il utilise comme source le livre « Campagne 1914 – 1918 - Historiques des 25e , 65e et 106e Bataillons de Chasseurs à Pied » Imprimeur-Éditeur E.-J. Caudron – Paris - 1935
 
-![](/content/images/2020/04/25bcp-1.jpeg)
+![5. 3 jours en aôut 14 (image 1)](/content/images/2020/04/25bcp-1.jpeg)
 
 L'avant-propos donne les précisions suivantes :
 
