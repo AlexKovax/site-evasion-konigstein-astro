@@ -39,7 +39,7 @@ Mais que fait ce monument en territoire tchèque? Dresde est loin…
 
 Recherche rapide sur internet: à cet endroit près du lieu-dit Kulm, à la suite de la bataille de Dresde du 26 et 27 août (gagnée par Napoléon), le 29 et le 30 août 1813 pour la première fois la coalition Russie-Autriche-Prusse va battre l’armée française (plus exactement le corps d’armée du général Wandamme). À partir de ce moment la chance abandonne Napoléon et il va perdre toutes ses batailles, de Leipzig à Waterloo. Cette victoire de Kulm est devenue l’une des plus glorieuses dans la mémoire des Autrichiens, des Prussiens et des Russes.
 
-![](/content/images/2020/09/image-9.png)
+![23. Août 2020: retour à Königstein (image 1)](/content/images/2020/09/image-9.png)
 
 Le village de Kulm s’appelle aujourd’hui Chlumec mais ce monument, construit en 1913, s’y dresse toujours, au bord de la route sur laquelle s’est terminée l’évasion de Léon et Vladimir. Maintenant nous pourrons presque refaire le chemin qu’ils ont parcouru depuis la forteresse: il faudrait juste savoir s’ils ont traversés la frontière et les montagnes en passant par Ostrov ou par Petrovice. Ainsi nous naviguons sur les cartes et essayons d’imaginer la route des deux évadés dans ces vallées et ces gorges.
 
@@ -69,13 +69,13 @@ _À Königstein, il avait l’impression de vivre un calvaire et se tenait isol�
 
 _Le 6 juillet 1915, il fit sa première tentative d’évasion, fut repris et condamné à sept semaines de prison. Le 28 mai 1917, il fit sa deuxième tentative, mais fut repris en Westphalie._
 
-![](/content/images/2020/09/image-10.png)
+![23. Août 2020: retour à Königstein (image 2)](/content/images/2020/09/image-10.png)
 
 Cette dernière réponse nous apprend donc de quel représentant de cette grande et célèbre famille Bennigsen il s’agit: Gueorgui Pavlovitch. Elle est accompagnée d’une photo du comte lors de sa détention à Königstein.
 
 Comme ses trois frères, par son éducation, par son service dans la Garde impériale, il est au plus près de la cour du tsar.
 
-![](/content/images/2020/09/image-11.png)
+![23. Août 2020: retour à Königstein (image 3)](/content/images/2020/09/image-11.png)
 
 Nous voyons ici son frère Adam (à gauche), en compagnie du grand-duc Dimitri (au centre), cousin germain du tsar, qui participa à l’assassinat de Raspoutine avec le prince Youssoupov en 1916.
 
@@ -91,7 +91,7 @@ C’est le 26 au matin que nous les trouvons. Il y a deux photos. Deux images in
 
 La première porte une légende bien précise:
 
-![](/content/images/2020/09/image-12.png)
+![23. Août 2020: retour à Königstein (image 4)](/content/images/2020/09/image-12.png)
 
 
 
@@ -101,12 +101,12 @@ Tout de suite, nous reconnaissons un des deux personnages: l’homme avec le dr�
 
 On reprend la photo de Gueorgui qui nous a tant intrigués lorsqu’il a dit qu’on y voit son père conduit sous bonne garde à Königstein après l’arrestation.
 
-![](/content/images/2020/09/image-13.png)
+![23. Août 2020: retour à Königstein (image 5)](/content/images/2020/09/image-13.png)
 
 Et là on comprend tout. À gauche de Vladimir, mais derrière lui, il y a un petit homme avec un chapeau qui porte une chemise claire. C’est Léon ! Méconnaissable, mais c’est lui. C’est vrai, comme il disait, qu’ils sont habillés comme l’as de pique.
 
 Nous ouvrons la deuxième photo avec la légende écrite par Ingo Busse: «17 mai 1915. Les prisonniers Dormois et Gabbine sont conduits du «hauptwache» (prison) de Königstein à Dresde pour être jugés.»
 
-![](/content/images/2020/09/image-14.png)
+![23. Août 2020: retour à Königstein (image 6)](/content/images/2020/09/image-14.png)
 
 **Léon, Vladimir, vous êtes magnifiques!!!**

@@ -50,7 +50,11 @@ const {
   jsonLd,
 } = Astro.props;
 const t = UI[locale];
-const pageTitle = title ? `${title} — ${t.siteName}` : t.siteName;
+// Google n'affiche qu'environ 65 caractères : le suffixe « — site » n'est ajouté que si le titre complet tient,
+// sinon le titre est coupé à la limite d'un mot.
+const SUFFIX = ` — ${t.siteName}`;
+const cutAtWord = (txt: string, max: number) => (txt.length <= max ? txt : txt.slice(0, max).replace(/\s+\S*$/, ''));
+const pageTitle = !title ? t.siteName : title.length + SUFFIX.length <= 65 ? `${title}${SUFFIX}` : cutAtWord(title, 65);
 const pageDescription = description || t.tagline;
 const canonical = new URL(path, Astro.site).href;
 const ogImageUrl = new URL(ogImage, Astro.site).href;

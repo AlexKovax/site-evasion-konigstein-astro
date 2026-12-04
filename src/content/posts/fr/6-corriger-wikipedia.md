@@ -15,7 +15,7 @@ Nous pouvons en revanche nous représenter cet endroit à l’époque en chercha
 
 Le général Giraud est fait prisonnier le 19 mai 1940 au cours de « ces tristes journées qui virent la fin de la 9ème armée devant une masse de chars et sous une aviation incroyablement supérieure ». Il est conduit à Königstein, dont il s’évadera en avril 1942.
 
-![](/content/images/2020/03/image.png)
+![6. Il faut corriger Wikipedia (image 1)](/content/images/2020/03/image.png)
 
 D’après le général Giraud lui-même et les différents textes que l’on peut lire, en particulier sur wikipedia, c'est **la seule** évasion réussie de la forteresse !! Il va falloir faire réviser cela !
 

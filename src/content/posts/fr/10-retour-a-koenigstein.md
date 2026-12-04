@@ -11,7 +11,7 @@ lang: "fr"
 
 Juillet 2018 : nous retournons à Königstein avec Alexis.
 
-![](/content/images/2020/extraction/10-retour-a-koenigstein-01.jpg)
+![12. De Koenigstein à Moscou (image 1)](/content/images/2020/extraction/10-retour-a-koenigstein-01.jpg)
 
 
 

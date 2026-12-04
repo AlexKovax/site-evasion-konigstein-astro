@@ -17,7 +17,7 @@ La fin de cette histoire n'a pas été aussi heureuse pour beaucoup d'habitants 
 
 Dès 1917, des milliers de ces "anciens", comme on les nomme, vont être arrêtés, jugés, et incarcérés dans "le château-prison" de la ville.
 
-![](/content/images/2020/03/xx01-1.jpg)
+![18. Tachkent: la fin du monde ancien (image 1)](/content/images/2020/03/xx01-1.jpg)
 
 C'est un assez grand complexe pénitencier construit au 19ème siècle, avec une église, la cathédrale de l'Intercession, qu'on voit sur la carte postale ci-dessus. Celle-ci a été reconstruite d'après les plans de l'ingénieur militaire Nikolaï Gabbine, qui a supervisé les travaux! Elle a été inaugurée en 1906.
 
@@ -29,7 +29,7 @@ Comme Fiodor Kerensky qui est un ancien procureur de Tachkent. Un jour de décem
 
 Comme le directeur de l'école technique de Tachkent, le colonel Dounin-Borkovski, qui, lui, a droit à un procès:
 
-![](/content/images/2020/03/--1-1.jpg)
+![18. Tachkent: la fin du monde ancien (image 2)](/content/images/2020/03/--1-1.jpg)
 
 _La Commission extraordinaire (Tcheka), considérant la situation terrible vécue actuellement par le prolétariat et suivant le slogan de la dictature du prolétariat a jugé que, d'après les preuves matérielles, la présence de Borkovski au sein de l'État soviétique est nuisible, et décide par conséquent d'isoler Dounin-Borkovski en l'envoyant dans un camp de concentration pour la bourgeoisie pour une durée de 6 mois._
 

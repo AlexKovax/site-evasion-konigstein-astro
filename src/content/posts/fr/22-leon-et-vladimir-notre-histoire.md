@@ -19,15 +19,15 @@ Ainsi, à la date où vraisemblablement le grand-père reçoit la lettre du Gabb
 
 Vaux-les-Palameix (wikipedia et [https://vauxlespalameix.pagesperso-orange.fr/histoire.htm](https://vauxlespalameix.pagesperso-orange.fr/histoire.htm))
 
-![](/content/images/2020/extraction/22-leon-et-vladimir-notre-histoire-02.png)
+![22. Léon et Vladimir : notre histoire (image 1)](/content/images/2020/extraction/22-leon-et-vladimir-notre-histoire-02.png)
 
 Situé dans le fameux saillant de Saint-Mihiel en 1914-1918, le village de Vaux-les-Palameix fut entièrement détruit pendant la guerre. Il fut reconstruit un peu plus bas que son ancien emplacement, et l’église, reconstruite toute neuve en 1926, s’élève à la place de l’ancienne qui datait de 1829.
 
-![](/content/images/2020/extraction/22-leon-et-vladimir-notre-histoire-03.jpg)
+![22. Léon et Vladimir : notre histoire (image 2)](/content/images/2020/extraction/22-leon-et-vladimir-notre-histoire-03.jpg)
 
 Vaux-les-Palameix est un des villages tués pour ainsi dire par la guerre. Il comptait 237 habitants en 1913 et 86 en 1923.
 
-![](/content/images/2020/12/Vaux-les-Palameix-02.jpg)
+![22. Léon et Vladimir : notre histoire (image 3)](/content/images/2020/12/Vaux-les-Palameix-02.jpg)
 
 Avant 1914, Vaux-les-Palameix était surtout connu par ses oseraies et sa vannerie célèbre dans toute l’Europe. Marie-France ajoute un souvenir concernant ce village qui nous fait retrouver les jours heureux de notre enfance à Dannevoux :
 

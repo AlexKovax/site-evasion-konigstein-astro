@@ -11,7 +11,7 @@ lang: "fr"
 
 Libéré, le grand-père revient en France. Il rejoint à Paris sa fiancée Clotilde Beauzée, notre grand-mère, et ils se marient à l’église d’Alésia (ce que les grands-parents ne manquaient jamais de signaler lorsque nous passions devant).
 
-![](/content/images/2020/03/-----------------------.jpg)
+![10. Léon: retour à la maison (image 1)](/content/images/2020/03/-----------------------.jpg)
 
 Le grand-père était né en 1891 à Sivry-sur-Meuse, d’une longue lignée de paysans.
 
@@ -19,11 +19,11 @@ J'ai retrouvé dans mon "cahier de famille", que j'ai écrit quand j'avais une d
 
 Son _grand-père paternel_, Jean-François Dormois, était né en 1830. Il était barbier. Avec sa femme _Hortense_, ils habitaient Strouville, au bout de Sivry.
 
-![](/content/images/2020/05/55.jpg)
+![10. Léon: retour à la maison (image 2)](/content/images/2020/05/55.jpg)
 
 Je ne résiste pas au plaisir de mettre ici la copie de ce qui est écrit sur Hortense, malgré la piètre calligraphie. Il s'agit d'un brouillon, que je n'ai pas mis au propre, contrairement au reste du cahier... Mais on voit à la fin une phrase écrite de la main du grand-père, car elle rapporte ce qu'a dit Hortense après le fâcheux incident relaté, en patois lorrain, que sans doute je n'arrivais pas à transcrire.
 
-![](/content/images/2020/extraction/chapitre-10-06.jpg)
+![10. Léon: retour à la maison (image 3)](/content/images/2020/extraction/chapitre-10-06.jpg)
 
 _Son grand-père maternel_, Louis Hanse, "était courrier. Il transportait les lettres de Sivry à la gare de Vilosne, dans une carriole à cheval. Son passe-temps était de jouer au billard, oubliant parfois le courrier... Quand sa femme Catherine en colère entrait dans la salle, il se cachait sous le billard. Elle disait "V n'avèmes vu le Louis?" (N.B. écrit aussi de la main du grand-père)". Sur _sa grand-mère: "la Catherine Vaudois_ était célèbre pour ses "tartines", à la confiture, au jambon... C'était de pauvres gens. La Catherine, veuve de bonne heure, se suffisait d'une poire cuite et d'un bout de pain".
 
